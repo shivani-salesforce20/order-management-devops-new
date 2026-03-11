@@ -19,3 +19,8 @@ perf:related to performance improvement
       ---git switch <branchname> <source-branch>
       ---git switch <branchname>
       ---git switch -c <branchname>, git switch -c <branchname> <source-branch>
+
+      git remote add origin https://github.com/shivani-salesforce20/order-management-devops-new
+
+      git push remote origin <branch-name>
+      local master/main---> remote master/main
