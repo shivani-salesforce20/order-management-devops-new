@@ -13,3 +13,9 @@ perf:related to performance improvement
       Step 1- create branch-- git branch <branchname>, git branch <branchname> <source-branch> 
       Step 2- switch to branch git checkout <branchname>
       step1+step2-- git checkout -b <branch-name>, git checkout -b <branch-name> <source-branch>
+
+
+      ### modern way of creating branch
+      ---git switch <branchname> <source-branch>
+      ---git switch <branchname>
+      ---git switch -c <branchname>, git switch -c <branchname> <source-branch>
